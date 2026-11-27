@@ -1,0 +1,53 @@
+.products {
+  padding: 60px 40px;
+  text-align: center;
+  
+  background: url("Coffee-Beans-HD-Background-.jpg") center/cover no-repeat;
+  height: 150vh;
+  }
+.products h2 {
+  font-size: 50px;
+  margin-bottom: 40px;
+  color:#fff;
+}
+.product-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.product-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  width: 250px;
+  box-shadow: 0 4px 8px rgba(239, 236, 236, 0.1);
+  transition: 0.3s;
+}
+.product-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+.product-card h3 {
+  margin: 15px 0 10px;
+}
+.product-card p {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #4b2e2e;
+}
+.product-card .btn {
+  display: inline-block;
+}
+.btn{
+  background-color: #4b2e2e;
+  color:#fff;
+  padding:10px 20px;
+  text-decoration: none;
+  border-radius:5px;
+  display:inline-block;
+}
+.btn:hover{
+  background-color: #4b2e2e;
+  
+}

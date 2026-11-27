@@ -1,0 +1,63 @@
+/* Products Section */
+.products {
+  padding: 60px 40px;
+  text-align: center;
+  
+  background: url("Coffee-Beans-HD-Background-.jpg") center/cover no-repeat;
+  height: 120vh;
+  font-size:50px;
+  color: rgb(242, 239, 235);
+}
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* Button inside navbar */
+.dropbtn {
+  background: rgba(7, 0, 0, 0.6);
+  color: #fff;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+  text-align:center;
+   font-size:50px;
+}
+
+/* Hover effect for button */
+.dropbtn:hover {
+  background: #ff9933;
+}
+
+/* Dropdown items (hidden by default) */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #1a0707;
+  min-width: 160px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  border-radius: 5px;
+  z-index: 1;
+}
+
+/* Individual links inside dropdown */
+.dropdown-content a {
+  color: white;
+  padding: 10px 14px;
+  text-decoration: none;
+  display: block;
+  transition: 0.3s;
+}
+
+/* Hover on links */
+.dropdown-content a:hover {
+  background-color: #ff9933;
+}
+
+/* Show dropdown when hovering over it */
+.dropdown:hover .dropdown-content {
+  display: block;
+}

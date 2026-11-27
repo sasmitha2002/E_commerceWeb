@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee Menu</title>
+  <link rel="stylesheet" href="c.css">
+</head>
+<body>
+<section class="products">
+    <link rel="stylesheet" href="c.css">
+    <h2>Coffee</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="R (1).jpg" alt="Oreo cake">
+        <h3>Oreo cake</h3>
+        <p>LKR 400.00</p>
+       <button class="btn small" onclick="addToCart('Oreo cake', 400)">Buy Now</button>
+      </div>
+      <div class="product-card">
+        <img src="OIP (4).webp" alt="Cheese cake">
+        <h3>Cheese cake</h3>
+        <p>LKR 450.00</p>
+        <button class="btn small" onclick="addToCart('Cheese cakee', 450)">Buy Now</button>
+      </div>
+      <div class="product-card">
+        <img src="th.jpg" alt="Brownie">
+        <h3>Brownie</h3>
+        <p>LKR 350.00</p>
+       <button class="btn small" onclick="addToCart('Brownie', 350)">Buy Now</button>
+      </div>
+     
+      
+      </div>
+      <a href="addtocart.html" class="btn">Add to Cart</a>
+    
+  
+   
+    
+  </section>
+
+  <script>
+function addToCart(name, price) {
+  // Get existing cart (or empty)
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+  // Check if product already exists
+  const existingItem = cart.find(item => item.name === name);
+  if (existingItem) {
+    existingItem.qty += 1; // increase quantity
+  } else {
+    cart.push({ name, price, qty: 1 });
+  }
+
+  // Save back to localStorage
+  localStorage.setItem("cart", JSON.stringify(cart));
+
+  alert(`${name} added to your cart!`);
+}
+</script>
+
+</body>
+</html>
+
+
